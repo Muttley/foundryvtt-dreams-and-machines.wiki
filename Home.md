@@ -1,7 +1,7 @@
 # Setting up Your Development Environment
 The following software/versions are required for building and testing the system at the current time.
 
- - NodeJS v20.17.0
+ - NodeJS v22.x
 
 If you use the Visual Studio Code editor, a number of helpful extensions are recommended (but not required):
 
@@ -75,15 +75,14 @@ mklink /d dreams-and-machines <reposity_directory>\system
 ### Run Foundry VTT
 Once the above steps are completed you should be able to run Foundry VTT and create a new World for the Shadowdark as you would for any other system.
 
-Recommended modules for development:
-- Developer Mode
-
 ## Development Workflow
 Within the repository you can run the following to compile the system and then watch files for changes:
 ```
 npm run build:watch
 ```
 This will allow you to make changes to the code within the repository and then just use `F5` to refresh Foundry and pick up the changes for testing.
+
+**NOTE:** Ensure the "Hot-Reload Package Files" FoundryVTT setting is enabled to ensure that changes you make to templates, css or i18n configurations are reflected immediately in FoundryVTT without having to reload.
 
 # Coding Style
 Please use the existing code as a guide, as well as conforming to [Editor Config](https://editorconfig.org) and [ESLint](https://eslint.org) settings included within the repository.
